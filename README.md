@@ -21,6 +21,8 @@ I enjoy building solutions at the intersection of electronics, software, and ene
 ![TinkerCad](https://img.shields.io/badge/TinkerCad_Circuits-00a4e4?style=for-the-badge)
 ![mikroC%20for%20PIC](https://img.shields.io/badge/mikroC_for_PIC-ff6f00?style=for-the-badge&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![emu8086](https://img.shields.io/badge/emu8086-4B0082?style=for-the-badge&logo=intel&logoColor=white)
 
 ## 📌 Some of my projects
 
